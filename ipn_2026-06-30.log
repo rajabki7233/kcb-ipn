@@ -1,0 +1,1009 @@
+[2026-06-30 10:12:59] === NEW REQUEST ===
+[2026-06-30 10:12:59] Method: POST
+[2026-06-30 10:12:59] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 10:12:59] Headers: Array
+(
+    [Content-Type] => application/json
+    [User-Agent] => PostmanRuntime/7.54.0
+    [Accept] => */*
+    [Postman-Token] => 35cca5c0-d1de-4fa3-abc5-10e7b60fe541
+    [Host] => localhost
+    [Accept-Encoding] => gzip, deflate, br
+    [Connection] => keep-alive
+    [Content-Length] => 0
+)
+
+[2026-06-30 10:12:59] Raw Body: 
+[2026-06-30 10:12:59] ERROR: Invalid JSON received
+[2026-06-30 10:14:30] === NEW REQUEST ===
+[2026-06-30 10:14:30] Method: POST
+[2026-06-30 10:14:30] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 10:14:30] Content-Type: application/json
+[2026-06-30 10:14:30] Raw Input Length: 0
+[2026-06-30 10:14:30] Raw Input: 
+[2026-06-30 10:14:30] ERROR: Empty request body
+[2026-06-30 10:15:52] === NEW REQUEST ===
+[2026-06-30 10:15:52] Method: POST
+[2026-06-30 10:15:52] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 10:15:52] Content-Type: application/json
+[2026-06-30 10:15:52] Raw Input Length: 795
+[2026-06-30 10:15:52] Raw Input: {
+  "header": {
+    "messageID": "POSTMAN123",
+    "originatorConversationID": "POSTMANCONV",
+    "channelCode": "202",
+    "timeStamp": "20250630120000"
+  },
+  "requestPayload": {
+    "primaryData": {
+      "businessKey": "1234567",
+      "businessKeyType": "notifyBiller"
+    },
+    "additionalData": {
+      "notificationData": {
+        "businessKey": "1234567",
+        "businessKeyType": "BillReferenceNumber",
+        "debitMSISDN": "254711000000",
+        "transactionAmt": "1000",
+        "transactionDate": "Mon Jun 30 12:00:00 EAT 2025",
+        "transactionID": "POSTMAN123",
+        "firstName": "POSTMAN USER",
+        "currency": "KES",
+        "narration": "Postman Test",
+        "transactionType": "MPESA",
+        "balance": "0"
+      }
+    }
+  }
+}
+[2026-06-30 10:15:52] ✅ JSON Parsed Successfully
+[2026-06-30 10:15:52] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => POSTMAN123
+            [originatorConversationID] => POSTMANCONV
+            [channelCode] => 202
+            [timeStamp] => 20250630120000
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Mon Jun 30 12:00:00 EAT 2025
+                            [transactionID] => POSTMAN123
+                            [firstName] => POSTMAN USER
+                            [currency] => KES
+                            [narration] => Postman Test
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 10:15:52] 💰 Payment Details:
+[2026-06-30 10:15:52]   Transaction: POSTMAN123
+[2026-06-30 10:15:52]   Amount: 1000 KES
+[2026-06-30 10:15:52]   Phone: 254711000000
+[2026-06-30 10:15:52]   Name: POSTMAN USER
+[2026-06-30 10:15:52]   Narration: Postman Test
+[2026-06-30 10:15:52] ✅ Payment saved to CSV
+[2026-06-30 10:15:52] ✅ Response sent: {"header":{"messageID":"POSTMAN123","originatorConversationID":"POSTMANCONV","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"POSTMAN123"}}}
+[2026-06-30 15:19:45] === NEW REQUEST ===
+[2026-06-30 15:19:45] Method: POST
+[2026-06-30 15:19:45] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:19:45] Content-Type: application/json
+[2026-06-30 15:19:45] Raw Input Length: 609
+[2026-06-30 15:19:45] Raw Input: {"header":{"messageID":"TEST1782825585241","originatorConversationID":"TESTCONV1782825585241","channelCode":"522533","timeStamp":"20260630131945"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:19:45 GMT+0300 (East Africa Time)","transactionID":"FT1782825585242","firstName":"John Doe","currency":"KES","narration":"School Fees","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:19:45] ✅ JSON Parsed Successfully
+[2026-06-30 15:19:45] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825585241
+            [originatorConversationID] => TESTCONV1782825585241
+            [channelCode] => 522533
+            [timeStamp] => 20260630131945
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:19:45 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825585242
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:19:45] 💰 Payment Details:
+[2026-06-30 15:19:45]   Transaction: FT1782825585242
+[2026-06-30 15:19:45]   Amount: 1000 KES
+[2026-06-30 15:19:45]   Phone: 254711000000
+[2026-06-30 15:19:45]   Name: John Doe
+[2026-06-30 15:19:45]   Narration: School Fees
+[2026-06-30 15:19:45] ✅ Payment saved to CSV
+[2026-06-30 15:19:45] ✅ Response sent: {"header":{"messageID":"TEST1782825585241","originatorConversationID":"TESTCONV1782825585241","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825585242"}}}
+[2026-06-30 15:19:47] === NEW REQUEST ===
+[2026-06-30 15:19:47] Method: POST
+[2026-06-30 15:19:47] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:19:47] Content-Type: application/json
+[2026-06-30 15:19:47] Raw Input Length: 609
+[2026-06-30 15:19:47] Raw Input: {"header":{"messageID":"TEST1782825587531","originatorConversationID":"TESTCONV1782825587531","channelCode":"522533","timeStamp":"20260630131947"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:19:47 GMT+0300 (East Africa Time)","transactionID":"FT1782825587531","firstName":"John Doe","currency":"KES","narration":"School Fees","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:19:47] ✅ JSON Parsed Successfully
+[2026-06-30 15:19:47] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825587531
+            [originatorConversationID] => TESTCONV1782825587531
+            [channelCode] => 522533
+            [timeStamp] => 20260630131947
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:19:47 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825587531
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:19:47] 💰 Payment Details:
+[2026-06-30 15:19:47]   Transaction: FT1782825587531
+[2026-06-30 15:19:47]   Amount: 1000 KES
+[2026-06-30 15:19:47]   Phone: 254711000000
+[2026-06-30 15:19:47]   Name: John Doe
+[2026-06-30 15:19:47]   Narration: School Fees
+[2026-06-30 15:19:47] ✅ Payment saved to CSV
+[2026-06-30 15:19:47] ✅ Response sent: {"header":{"messageID":"TEST1782825587531","originatorConversationID":"TESTCONV1782825587531","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825587531"}}}
+[2026-06-30 15:19:47] === NEW REQUEST ===
+[2026-06-30 15:19:47] Method: POST
+[2026-06-30 15:19:47] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:19:47] Content-Type: application/json
+[2026-06-30 15:19:47] Raw Input Length: 609
+[2026-06-30 15:19:47] Raw Input: {"header":{"messageID":"TEST1782825587702","originatorConversationID":"TESTCONV1782825587702","channelCode":"522533","timeStamp":"20260630131947"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:19:47 GMT+0300 (East Africa Time)","transactionID":"FT1782825587702","firstName":"John Doe","currency":"KES","narration":"School Fees","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:19:47] ✅ JSON Parsed Successfully
+[2026-06-30 15:19:47] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825587702
+            [originatorConversationID] => TESTCONV1782825587702
+            [channelCode] => 522533
+            [timeStamp] => 20260630131947
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:19:47 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825587702
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:19:47] 💰 Payment Details:
+[2026-06-30 15:19:47]   Transaction: FT1782825587702
+[2026-06-30 15:19:47]   Amount: 1000 KES
+[2026-06-30 15:19:47]   Phone: 254711000000
+[2026-06-30 15:19:47]   Name: John Doe
+[2026-06-30 15:19:47]   Narration: School Fees
+[2026-06-30 15:19:47] ✅ Payment saved to CSV
+[2026-06-30 15:19:47] ✅ Response sent: {"header":{"messageID":"TEST1782825587702","originatorConversationID":"TESTCONV1782825587702","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825587702"}}}
+[2026-06-30 15:19:47] === NEW REQUEST ===
+[2026-06-30 15:19:47] Method: POST
+[2026-06-30 15:19:47] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:19:47] Content-Type: application/json
+[2026-06-30 15:19:47] Raw Input Length: 609
+[2026-06-30 15:19:47] Raw Input: {"header":{"messageID":"TEST1782825587867","originatorConversationID":"TESTCONV1782825587867","channelCode":"522533","timeStamp":"20260630131947"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:19:47 GMT+0300 (East Africa Time)","transactionID":"FT1782825587867","firstName":"John Doe","currency":"KES","narration":"School Fees","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:19:47] ✅ JSON Parsed Successfully
+[2026-06-30 15:19:47] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825587867
+            [originatorConversationID] => TESTCONV1782825587867
+            [channelCode] => 522533
+            [timeStamp] => 20260630131947
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:19:47 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825587867
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:19:47] 💰 Payment Details:
+[2026-06-30 15:19:47]   Transaction: FT1782825587867
+[2026-06-30 15:19:47]   Amount: 1000 KES
+[2026-06-30 15:19:47]   Phone: 254711000000
+[2026-06-30 15:19:47]   Name: John Doe
+[2026-06-30 15:19:47]   Narration: School Fees
+[2026-06-30 15:19:47] ✅ Payment saved to CSV
+[2026-06-30 15:19:47] ✅ Response sent: {"header":{"messageID":"TEST1782825587867","originatorConversationID":"TESTCONV1782825587867","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825587867"}}}
+[2026-06-30 15:19:48] === NEW REQUEST ===
+[2026-06-30 15:19:48] Method: POST
+[2026-06-30 15:19:48] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:19:48] Content-Type: application/json
+[2026-06-30 15:19:48] Raw Input Length: 609
+[2026-06-30 15:19:48] Raw Input: {"header":{"messageID":"TEST1782825588085","originatorConversationID":"TESTCONV1782825588085","channelCode":"522533","timeStamp":"20260630131948"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:19:48 GMT+0300 (East Africa Time)","transactionID":"FT1782825588085","firstName":"John Doe","currency":"KES","narration":"School Fees","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:19:48] ✅ JSON Parsed Successfully
+[2026-06-30 15:19:48] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825588085
+            [originatorConversationID] => TESTCONV1782825588085
+            [channelCode] => 522533
+            [timeStamp] => 20260630131948
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:19:48 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825588085
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:19:48] 💰 Payment Details:
+[2026-06-30 15:19:48]   Transaction: FT1782825588085
+[2026-06-30 15:19:48]   Amount: 1000 KES
+[2026-06-30 15:19:48]   Phone: 254711000000
+[2026-06-30 15:19:48]   Name: John Doe
+[2026-06-30 15:19:48]   Narration: School Fees
+[2026-06-30 15:19:48] ✅ Payment saved to CSV
+[2026-06-30 15:19:48] ✅ Response sent: {"header":{"messageID":"TEST1782825588085","originatorConversationID":"TESTCONV1782825588085","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825588085"}}}
+[2026-06-30 15:20:43] === NEW REQUEST ===
+[2026-06-30 15:20:43] Method: POST
+[2026-06-30 15:20:43] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:20:43] Content-Type: Not set
+[2026-06-30 15:20:43] Raw Input Length: 0
+[2026-06-30 15:20:43] Raw Input: 
+[2026-06-30 15:20:43] ERROR: Empty request body
+[2026-06-30 15:20:50] === NEW REQUEST ===
+[2026-06-30 15:20:50] Method: GET
+[2026-06-30 15:20:50] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:20:50] Content-Type: Not set
+[2026-06-30 15:20:50] Raw Input Length: 0
+[2026-06-30 15:20:51] Raw Input: 
+[2026-06-30 15:22:11] === NEW REQUEST ===
+[2026-06-30 15:22:11] Method: GET
+[2026-06-30 15:22:11] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:22:11] Content-Type: Not set
+[2026-06-30 15:22:11] Raw Input Length: 0
+[2026-06-30 15:22:11] Raw Input: 
+[2026-06-30 15:22:18] === NEW REQUEST ===
+[2026-06-30 15:22:18] Method: GET
+[2026-06-30 15:22:18] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:22:18] Content-Type: Not set
+[2026-06-30 15:22:18] Raw Input Length: 0
+[2026-06-30 15:22:18] Raw Input: 
+[2026-06-30 15:22:30] === NEW REQUEST ===
+[2026-06-30 15:22:30] Method: POST
+[2026-06-30 15:22:30] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:22:30] Content-Type: Not set
+[2026-06-30 15:22:30] Raw Input Length: 0
+[2026-06-30 15:22:30] Raw Input: 
+[2026-06-30 15:22:30] ERROR: Empty request body
+[2026-06-30 15:22:40] === NEW REQUEST ===
+[2026-06-30 15:22:40] Method: POST
+[2026-06-30 15:22:40] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:22:40] Content-Type: application/json
+[2026-06-30 15:22:40] Raw Input Length: 609
+[2026-06-30 15:22:40] Raw Input: {"header":{"messageID":"TEST1782825760716","originatorConversationID":"TESTCONV1782825760716","channelCode":"522533","timeStamp":"20260630132240"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:22:40 GMT+0300 (East Africa Time)","transactionID":"FT1782825760716","firstName":"John Doe","currency":"KES","narration":"School Fees","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:22:40] ✅ JSON Parsed Successfully
+[2026-06-30 15:22:40] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825760716
+            [originatorConversationID] => TESTCONV1782825760716
+            [channelCode] => 522533
+            [timeStamp] => 20260630132240
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:22:40 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825760716
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:22:40] 💰 Payment Details:
+[2026-06-30 15:22:40]   Transaction: FT1782825760716
+[2026-06-30 15:22:40]   Amount: 1000 KES
+[2026-06-30 15:22:40]   Phone: 254711000000
+[2026-06-30 15:22:40]   Name: John Doe
+[2026-06-30 15:22:40]   Narration: School Fees
+[2026-06-30 15:22:40] ✅ Payment saved to CSV
+[2026-06-30 15:22:40] ✅ Response sent: {"header":{"messageID":"TEST1782825760716","originatorConversationID":"TESTCONV1782825760716","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825760716"}}}
+[2026-06-30 15:22:48] === NEW REQUEST ===
+[2026-06-30 15:22:48] Method: POST
+[2026-06-30 15:22:48] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:22:48] Content-Type: application/json
+[2026-06-30 15:22:48] Raw Input Length: 614
+[2026-06-30 15:22:48] Raw Input: {"header":{"messageID":"TEST1782825768249","originatorConversationID":"TESTCONV1782825768249","channelCode":"522533","timeStamp":"20260630132248"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254711000000","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:22:48 GMT+0300 (East Africa Time)","transactionID":"FT1782825768249","firstName":"John Doe","currency":"KES","narration":"School Fees 1213","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:22:48] ✅ JSON Parsed Successfully
+[2026-06-30 15:22:48] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825768249
+            [originatorConversationID] => TESTCONV1782825768249
+            [channelCode] => 522533
+            [timeStamp] => 20260630132248
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254711000000
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:22:48 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825768249
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees 1213
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:22:48] 💰 Payment Details:
+[2026-06-30 15:22:48]   Transaction: FT1782825768249
+[2026-06-30 15:22:48]   Amount: 1000 KES
+[2026-06-30 15:22:48]   Phone: 254711000000
+[2026-06-30 15:22:48]   Name: John Doe
+[2026-06-30 15:22:48]   Narration: School Fees 1213
+[2026-06-30 15:22:48] ✅ Payment saved to CSV
+[2026-06-30 15:22:48] ✅ Response sent: {"header":{"messageID":"TEST1782825768249","originatorConversationID":"TESTCONV1782825768249","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825768249"}}}
+[2026-06-30 15:23:02] === NEW REQUEST ===
+[2026-06-30 15:23:02] Method: POST
+[2026-06-30 15:23:02] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:23:02] Content-Type: application/json
+[2026-06-30 15:23:02] Raw Input Length: 614
+[2026-06-30 15:23:02] Raw Input: {"header":{"messageID":"TEST1782825782618","originatorConversationID":"TESTCONV1782825782618","channelCode":"522533","timeStamp":"20260630132302"},"requestPayload":{"primaryData":{"businessKey":"1234567","businessKeyType":"notifyBiller"},"additionalData":{"notificationData":{"businessKey":"1234567","businessKeyType":"BillReferenceNumber","debitMSISDN":"254115285771","transactionAmt":"1000","transactionDate":"Tue Jun 30 2026 16:23:02 GMT+0300 (East Africa Time)","transactionID":"FT1782825782618","firstName":"John Doe","currency":"KES","narration":"School Fees 1213","transactionType":"MPESA","balance":"0"}}}}
+[2026-06-30 15:23:02] ✅ JSON Parsed Successfully
+[2026-06-30 15:23:02] Data structure: Array
+(
+    [header] => Array
+        (
+            [messageID] => TEST1782825782618
+            [originatorConversationID] => TESTCONV1782825782618
+            [channelCode] => 522533
+            [timeStamp] => 20260630132302
+        )
+
+    [requestPayload] => Array
+        (
+            [primaryData] => Array
+                (
+                    [businessKey] => 1234567
+                    [businessKeyType] => notifyBiller
+                )
+
+            [additionalData] => Array
+                (
+                    [notificationData] => Array
+                        (
+                            [businessKey] => 1234567
+                            [businessKeyType] => BillReferenceNumber
+                            [debitMSISDN] => 254115285771
+                            [transactionAmt] => 1000
+                            [transactionDate] => Tue Jun 30 2026 16:23:02 GMT+0300 (East Africa Time)
+                            [transactionID] => FT1782825782618
+                            [firstName] => John Doe
+                            [currency] => KES
+                            [narration] => School Fees 1213
+                            [transactionType] => MPESA
+                            [balance] => 0
+                        )
+
+                )
+
+        )
+
+)
+
+[2026-06-30 15:23:02] 💰 Payment Details:
+[2026-06-30 15:23:02]   Transaction: FT1782825782618
+[2026-06-30 15:23:02]   Amount: 1000 KES
+[2026-06-30 15:23:02]   Phone: 254115285771
+[2026-06-30 15:23:02]   Name: John Doe
+[2026-06-30 15:23:02]   Narration: School Fees 1213
+[2026-06-30 15:23:02] ✅ Payment saved to CSV
+[2026-06-30 15:23:02] ✅ Response sent: {"header":{"messageID":"TEST1782825782618","originatorConversationID":"TESTCONV1782825782618","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT1782825782618"}}}
+[2026-06-30 15:23:12] === NEW REQUEST ===
+[2026-06-30 15:23:12] Method: POST
+[2026-06-30 15:23:12] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:23:12] Content-Type: application/json
+[2026-06-30 15:23:12] Raw Input Length: 359
+[2026-06-30 15:23:12] Raw Input: {"transactionReference":"FT000262556","requestId":"REQ1782825792264","channelCode":"202","timestamp":"20260630132312","transactionAmount":"1000","currency":"KES","customerName":"John Doe","customerMobileNumber":"254711000000","balance":"0","narration":"Account Transfer","creditAccountIdentifier":"1234567890","organizationShortCode":"202","tillNumber":"202"}
+[2026-06-30 15:23:12] ✅ JSON Parsed Successfully
+[2026-06-30 15:23:12] Data structure: Array
+(
+    [transactionReference] => FT000262556
+    [requestId] => REQ1782825792264
+    [channelCode] => 202
+    [timestamp] => 20260630132312
+    [transactionAmount] => 1000
+    [currency] => KES
+    [customerName] => John Doe
+    [customerMobileNumber] => 254711000000
+    [balance] => 0
+    [narration] => Account Transfer
+    [creditAccountIdentifier] => 1234567890
+    [organizationShortCode] => 202
+    [tillNumber] => 202
+)
+
+[2026-06-30 15:23:12] 💰 Payment Details:
+[2026-06-30 15:23:12]   Transaction: FT000262556
+[2026-06-30 15:23:12]   Amount: 1000 KES
+[2026-06-30 15:23:12]   Phone: 254711000000
+[2026-06-30 15:23:12]   Name: John Doe
+[2026-06-30 15:23:12]   Narration: Account Transfer
+[2026-06-30 15:23:12] ✅ Payment saved to CSV
+[2026-06-30 15:23:12] ✅ Response sent: {"header":{"messageID":"REQ1782825792264","originatorConversationID":"FT000262556","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT000262556"}}}
+[2026-06-30 15:24:02] === NEW REQUEST ===
+[2026-06-30 15:24:02] Method: GET
+[2026-06-30 15:24:02] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 15:24:02] Content-Type: Not set
+[2026-06-30 15:24:02] Raw Input Length: 0
+[2026-06-30 15:24:02] Raw Input: 
+[2026-06-30 16:30:32] === NEW REQUEST ===
+[2026-06-30 16:30:32] Method: POST
+[2026-06-30 16:30:32] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:30:32] Content-Type: Not set
+[2026-06-30 16:30:32] Raw Input Length: 0
+[2026-06-30 16:30:32] Raw Input: 
+[2026-06-30 16:30:32] ERROR: Empty request body
+[2026-06-30 16:30:57] === NEW REQUEST ===
+[2026-06-30 16:30:57] Method: POST
+[2026-06-30 16:30:57] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:30:57] Content-Type: application/json
+[2026-06-30 16:30:57] Raw Input Length: 440
+[2026-06-30 16:30:57] Raw Input: {
+  "transactionReference": "FT000262556",
+  "requestId": "12345",
+  "channelCode": "202",
+  "timestamp": "202111110305",
+  "transactionAmount": "1000",
+  "currency": "KES",
+  "customerReference": "KES",
+  "customerName": "Peter Bor",
+  "customerMobileNumber": "254711000000",
+  "balance": "0",
+  "narration": "School Fees",
+  "creditAccountIdentifier": "1234567890",
+  "organizationShortCode": "202",
+  "tillNumber": "202"
+}
+[2026-06-30 16:30:57] ✅ JSON Parsed Successfully
+[2026-06-30 16:30:57] Data structure: Array
+(
+    [transactionReference] => FT000262556
+    [requestId] => 12345
+    [channelCode] => 202
+    [timestamp] => 202111110305
+    [transactionAmount] => 1000
+    [currency] => KES
+    [customerReference] => KES
+    [customerName] => Peter Bor
+    [customerMobileNumber] => 254711000000
+    [balance] => 0
+    [narration] => School Fees
+    [creditAccountIdentifier] => 1234567890
+    [organizationShortCode] => 202
+    [tillNumber] => 202
+)
+
+[2026-06-30 16:30:57] 💰 Payment Details:
+[2026-06-30 16:30:57]   Transaction: FT000262556
+[2026-06-30 16:30:57]   Amount: 1000 KES
+[2026-06-30 16:30:57]   Phone: 254711000000
+[2026-06-30 16:30:57]   Name: Peter Bor
+[2026-06-30 16:30:57]   Narration: School Fees
+[2026-06-30 16:30:57] ✅ Payment saved to CSV
+[2026-06-30 16:30:57] ✅ Response sent: {"header":{"messageID":"12345","originatorConversationID":"FT000262556","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT000262556"}}}
+[2026-06-30 16:32:06] === NEW REQUEST ===
+[2026-06-30 16:32:06] Method: POST
+[2026-06-30 16:32:06] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:32:06] Content-Type: application/json
+[2026-06-30 16:32:06] Raw Input Length: 444
+[2026-06-30 16:32:06] Raw Input: {
+  "transactionReference": "FT000262556",
+  "requestId": "12345",
+  "channelCode": "202",
+  "timestamp": "202111110305",
+  "transactionAmount": "1000",
+  "currency": "KES",
+  "customerReference": "KES",
+  "customerName": "Rajab kiprono",
+  "customerMobileNumber": "254711000000",
+  "balance": "0",
+  "narration": "School Fees",
+  "creditAccountIdentifier": "1234567890",
+  "organizationShortCode": "202",
+  "tillNumber": "202"
+}
+[2026-06-30 16:32:06] ✅ JSON Parsed Successfully
+[2026-06-30 16:32:06] Data structure: Array
+(
+    [transactionReference] => FT000262556
+    [requestId] => 12345
+    [channelCode] => 202
+    [timestamp] => 202111110305
+    [transactionAmount] => 1000
+    [currency] => KES
+    [customerReference] => KES
+    [customerName] => Rajab kiprono
+    [customerMobileNumber] => 254711000000
+    [balance] => 0
+    [narration] => School Fees
+    [creditAccountIdentifier] => 1234567890
+    [organizationShortCode] => 202
+    [tillNumber] => 202
+)
+
+[2026-06-30 16:32:06] 💰 Payment Details:
+[2026-06-30 16:32:06]   Transaction: FT000262556
+[2026-06-30 16:32:06]   Amount: 1000 KES
+[2026-06-30 16:32:06]   Phone: 254711000000
+[2026-06-30 16:32:06]   Name: Rajab kiprono
+[2026-06-30 16:32:06]   Narration: School Fees
+[2026-06-30 16:32:06] ✅ Payment saved to CSV
+[2026-06-30 16:32:06] ✅ Response sent: {"header":{"messageID":"12345","originatorConversationID":"FT000262556","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT000262556"}}}
+[2026-06-30 16:32:51] === NEW REQUEST ===
+[2026-06-30 16:32:51] Method: GET
+[2026-06-30 16:32:51] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:32:51] Content-Type: application/json
+[2026-06-30 16:32:51] Raw Input Length: 444
+[2026-06-30 16:32:51] Raw Input: {
+  "transactionReference": "FT000262556",
+  "requestId": "12345",
+  "channelCode": "202",
+  "timestamp": "202111110305",
+  "transactionAmount": "1000",
+  "currency": "KES",
+  "customerReference": "KES",
+  "customerName": "Rajab kiprono",
+  "customerMobileNumber": "254711000000",
+  "balance": "0",
+  "narration": "School Fees",
+  "creditAccountIdentifier": "1234567890",
+  "organizationShortCode": "202",
+  "tillNumber": "202"
+}
+[2026-06-30 16:33:08] === NEW REQUEST ===
+[2026-06-30 16:33:08] Method: GET
+[2026-06-30 16:33:08] URI: /kcb-ipn/kcb-ipn.php?=3
+[2026-06-30 16:33:08] Content-Type: application/json
+[2026-06-30 16:33:08] Raw Input Length: 444
+[2026-06-30 16:33:08] Raw Input: {
+  "transactionReference": "FT000262556",
+  "requestId": "12345",
+  "channelCode": "202",
+  "timestamp": "202111110305",
+  "transactionAmount": "1000",
+  "currency": "KES",
+  "customerReference": "KES",
+  "customerName": "Rajab kiprono",
+  "customerMobileNumber": "254711000000",
+  "balance": "0",
+  "narration": "School Fees",
+  "creditAccountIdentifier": "1234567890",
+  "organizationShortCode": "202",
+  "tillNumber": "202"
+}
+[2026-06-30 16:34:22] === NEW REQUEST ===
+[2026-06-30 16:34:22] Method: POST
+[2026-06-30 16:34:22] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:34:22] Content-Type: application/json
+[2026-06-30 16:34:22] Raw Input Length: 444
+[2026-06-30 16:34:22] Raw Input: {
+  "transactionReference": "FT000262556",
+  "requestId": "12345",
+  "channelCode": "202",
+  "timestamp": "202111110305",
+  "transactionAmount": "1000",
+  "currency": "KES",
+  "customerReference": "KES",
+  "customerName": "Rajab kiprono",
+  "customerMobileNumber": "254711000000",
+  "balance": "0",
+  "narration": "School Fees",
+  "creditAccountIdentifier": "1234567890",
+  "organizationShortCode": "202",
+  "tillNumber": "202"
+}
+[2026-06-30 16:34:22] ✅ JSON Parsed Successfully
+[2026-06-30 16:34:22] Data structure: Array
+(
+    [transactionReference] => FT000262556
+    [requestId] => 12345
+    [channelCode] => 202
+    [timestamp] => 202111110305
+    [transactionAmount] => 1000
+    [currency] => KES
+    [customerReference] => KES
+    [customerName] => Rajab kiprono
+    [customerMobileNumber] => 254711000000
+    [balance] => 0
+    [narration] => School Fees
+    [creditAccountIdentifier] => 1234567890
+    [organizationShortCode] => 202
+    [tillNumber] => 202
+)
+
+[2026-06-30 16:34:22] 💰 Payment Details:
+[2026-06-30 16:34:22]   Transaction: FT000262556
+[2026-06-30 16:34:22]   Amount: 1000 KES
+[2026-06-30 16:34:22]   Phone: 254711000000
+[2026-06-30 16:34:22]   Name: Rajab kiprono
+[2026-06-30 16:34:22]   Narration: School Fees
+[2026-06-30 16:34:22] ✅ Payment saved to CSV
+[2026-06-30 16:34:22] ✅ Response sent: {"header":{"messageID":"12345","originatorConversationID":"FT000262556","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"FT000262556"}}}
+[2026-06-30 16:41:07] === NEW REQUEST ===
+[2026-06-30 16:41:07] Method: POST
+[2026-06-30 16:41:07] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:41:07] Content-Type: application/json
+[2026-06-30 16:41:07] Raw Input Length: 892
+[2026-06-30 16:41:07] Raw Input: {
+      "messageID": "TEST123",
+      "originatorConversationID": "CONV123",
+      "channelCode": "202",
+      "timeStamp": "20250630120000"
+    },
+    "requestPayload": {
+      "primaryData": {
+        "businessKey": "1234567",
+        "businessKeyType": "notifyBiller"
+      },
+      "additionalData": {
+        "notificationData": {
+          "businessKey": "1234567",
+          "businessKeyType": "BillReferenceNumber",
+          "debitMSISDN": "254711000000",
+          "transactionAmt": "1500.00",
+          "transactionDate": "Mon Jun 30 12:00:00 EAT 2025",
+          "transactionID": "DBTEST001",
+          "firstName": "DATABASE",
+          "middleName": "",
+          "lastName": "TEST",
+          "currency": "KES",
+          "narration": "Database Test Payment",
+          "transactionType": "MPESA",
+          "balance": "0.00"
+        }
+      }
+    }
+[2026-06-30 16:41:07] ERROR: Invalid JSON received
+[2026-06-30 16:41:17] === NEW REQUEST ===
+[2026-06-30 16:41:17] Method: POST
+[2026-06-30 16:41:17] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:41:17] Content-Type: application/json
+[2026-06-30 16:41:17] Raw Input Length: 892
+[2026-06-30 16:41:17] Raw Input: {
+      "messageID": "TEST123",
+      "originatorConversationID": "CONV123",
+      "channelCode": "202",
+      "timeStamp": "20250630120000"
+    },
+    "requestPayload": {
+      "primaryData": {
+        "businessKey": "1234567",
+        "businessKeyType": "notifyBiller"
+      },
+      "additionalData": {
+        "notificationData": {
+          "businessKey": "1234567",
+          "businessKeyType": "BillReferenceNumber",
+          "debitMSISDN": "254711000000",
+          "transactionAmt": "1500.00",
+          "transactionDate": "Mon Jun 30 12:00:00 EAT 2025",
+          "transactionID": "DBTEST001",
+          "firstName": "DATABASE",
+          "middleName": "",
+          "lastName": "TEST",
+          "currency": "KES",
+          "narration": "Database Test Payment",
+          "transactionType": "MPESA",
+          "balance": "0.00"
+        }
+      }
+    }
+[2026-06-30 16:41:17] ERROR: Invalid JSON received
+[2026-06-30 16:41:54] === NEW REQUEST ===
+[2026-06-30 16:41:54] Method: POST
+[2026-06-30 16:41:54] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:41:54] Content-Type: application/json
+[2026-06-30 16:41:54] Raw Input Length: 334
+[2026-06-30 16:41:54] Raw Input: {
+  "header": {
+    "messageID": "TEST123",
+    "originatorConversationID": "CONV123"
+  },
+  "requestPayload": {
+    "additionalData": {
+      "notificationData": {
+        "transactionID": "TXN001",
+        "transactionAmt": "100",
+        "debitMSISDN": "254711000000",
+        "firstName": "TEST"
+      }
+    }
+  }
+}
+[2026-06-30 16:41:54] ✅ JSON Parsed Successfully
+[2026-06-30 16:41:54] 💰 Payment Details:
+[2026-06-30 16:41:54]   Transaction: TXN001
+[2026-06-30 16:41:54]   Amount: 100 KES
+[2026-06-30 16:41:54]   Phone: 254711000000
+[2026-06-30 16:41:54]   Name: TEST
+[2026-06-30 16:41:54]   Narration: N/A
+[2026-06-30 16:41:54] ✅ Payment saved to database
+[2026-06-30 16:41:54] ✅ Response sent: {"header":{"messageID":"TEST123","originatorConversationID":"CONV123","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"TXN001"}}}
+[2026-06-30 16:42:50] === NEW REQUEST ===
+[2026-06-30 16:42:50] Method: POST
+[2026-06-30 16:42:50] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:42:50] Content-Type: application/json
+[2026-06-30 16:42:50] Raw Input Length: 332
+[2026-06-30 16:42:50] Raw Input: {
+  "header": {
+    "messageID": "Kenya",
+    "originatorConversationID": "CONV123"
+  },
+  "requestPayload": {
+    "additionalData": {
+      "notificationData": {
+        "transactionID": "TXN001",
+        "transactionAmt": "100",
+        "debitMSISDN": "254711000000",
+        "firstName": "TEST"
+      }
+    }
+  }
+}
+[2026-06-30 16:42:50] ✅ JSON Parsed Successfully
+[2026-06-30 16:42:50] 💰 Payment Details:
+[2026-06-30 16:42:50]   Transaction: TXN001
+[2026-06-30 16:42:50]   Amount: 100 KES
+[2026-06-30 16:42:50]   Phone: 254711000000
+[2026-06-30 16:42:50]   Name: TEST
+[2026-06-30 16:42:50]   Narration: N/A
+[2026-06-30 16:42:50] ✅ Payment saved to database
+[2026-06-30 16:42:50] ✅ Response sent: {"header":{"messageID":"Kenya","originatorConversationID":"CONV123","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"TXN001"}}}
+[2026-06-30 16:43:02] === NEW REQUEST ===
+[2026-06-30 16:43:02] Method: POST
+[2026-06-30 16:43:02] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:43:02] Content-Type: application/json
+[2026-06-30 16:43:02] Raw Input Length: 332
+[2026-06-30 16:43:02] Raw Input: {
+  "header": {
+    "messageID": "Kenya",
+    "originatorConversationID": "CONV123"
+  },
+  "requestPayload": {
+    "additionalData": {
+      "notificationData": {
+        "transactionID": "TXN001",
+        "transactionAmt": "100",
+        "debitMSISDN": "254711000000",
+        "firstName": "TEST"
+      }
+    }
+  }
+}
+[2026-06-30 16:43:02] ✅ JSON Parsed Successfully
+[2026-06-30 16:43:02] 💰 Payment Details:
+[2026-06-30 16:43:02]   Transaction: TXN001
+[2026-06-30 16:43:02]   Amount: 100 KES
+[2026-06-30 16:43:02]   Phone: 254711000000
+[2026-06-30 16:43:02]   Name: TEST
+[2026-06-30 16:43:02]   Narration: N/A
+[2026-06-30 16:43:02] ✅ Payment saved to database
+[2026-06-30 16:43:02] ✅ Response sent: {"header":{"messageID":"Kenya","originatorConversationID":"CONV123","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"TXN001"}}}
+[2026-06-30 16:43:18] === NEW REQUEST ===
+[2026-06-30 16:43:18] Method: POST
+[2026-06-30 16:43:18] URI: /kcb-ipn/kcb-ipn.php
+[2026-06-30 16:43:18] Content-Type: application/json
+[2026-06-30 16:43:18] Raw Input Length: 332
+[2026-06-30 16:43:18] Raw Input: {
+  "header": {
+    "messageID": "Kenya",
+    "originatorConversationID": "COfV123"
+  },
+  "requestPayload": {
+    "additionalData": {
+      "notificationData": {
+        "transactionID": "TXN091",
+        "transactionAmt": "100",
+        "debitMSISDN": "254711080000",
+        "firstName": "TEST"
+      }
+    }
+  }
+}
+[2026-06-30 16:43:18] ✅ JSON Parsed Successfully
+[2026-06-30 16:43:18] 💰 Payment Details:
+[2026-06-30 16:43:18]   Transaction: TXN091
+[2026-06-30 16:43:18]   Amount: 100 KES
+[2026-06-30 16:43:18]   Phone: 254711080000
+[2026-06-30 16:43:18]   Name: TEST
+[2026-06-30 16:43:18]   Narration: N/A
+[2026-06-30 16:43:18] ✅ Payment saved to database
+[2026-06-30 16:43:18] ✅ Response sent: {"header":{"messageID":"Kenya","originatorConversationID":"COfV123","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"TXN091"}}}

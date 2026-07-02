@@ -1,0 +1,60 @@
+[2026-07-01 07:53:58] === NEW REQUEST ===
+[2026-07-01 07:53:58] Method: POST
+[2026-07-01 07:53:58] URI: /kcb-ipn/kcb-ipn.php
+[2026-07-01 07:53:58] Content-Type: application/json
+[2026-07-01 07:53:58] Raw Input Length: 333
+[2026-07-01 07:53:58] Raw Input: {
+  "header": {
+    "messageID": "KeLLY",
+    "originatorConversationID": "C2fV123"
+  },
+  "requestPayload": {
+    "additionalData": {
+      "notificationData": {
+        "transactionID": "TXN0M1",
+        "transactionAmt": "1000",
+        "debitMSISDN": "254711080000",
+        "firstName": "TEST"
+      }
+    }
+  }
+}
+[2026-07-01 07:53:58] ✅ JSON Parsed Successfully
+[2026-07-01 07:53:58] 💰 Payment Details:
+[2026-07-01 07:53:58]   Transaction: TXN0M1
+[2026-07-01 07:53:58]   Amount: 1000 KES
+[2026-07-01 07:53:58]   Phone: 254711080000
+[2026-07-01 07:53:58]   Name: TEST
+[2026-07-01 07:53:58]   Narration: N/A
+[2026-07-01 07:53:58] ✅ Payment saved to database
+[2026-07-01 07:53:58] ✅ Response sent: {"header":{"messageID":"KeLLY","originatorConversationID":"C2fV123","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"TXN0M1"}}}
+[2026-07-01 07:55:15] === NEW REQUEST ===
+[2026-07-01 07:55:15] Method: POST
+[2026-07-01 07:55:15] URI: /kcb-ipn/kcb-ipn.php
+[2026-07-01 07:55:15] Content-Type: application/json
+[2026-07-01 07:55:15] Raw Input Length: 331
+[2026-07-01 07:55:15] Raw Input: {
+  "header": {
+    "messageID": "Ken",
+    "originatorConversationID": "C2f6123"
+  },
+  "requestPayload": {
+    "additionalData": {
+      "notificationData": {
+        "transactionID": "TXN081",
+        "transactionAmt": "1000",
+        "debitMSISDN": "254711080000",
+        "firstName": "TEST"
+      }
+    }
+  }
+}
+[2026-07-01 07:55:15] ✅ JSON Parsed Successfully
+[2026-07-01 07:55:15] 💰 Payment Details:
+[2026-07-01 07:55:15]   Transaction: TXN081
+[2026-07-01 07:55:15]   Amount: 1000 KES
+[2026-07-01 07:55:15]   Phone: 254711080000
+[2026-07-01 07:55:15]   Name: TEST
+[2026-07-01 07:55:15]   Narration: N/A
+[2026-07-01 07:55:15] ✅ Payment saved to database
+[2026-07-01 07:55:15] ✅ Response sent: {"header":{"messageID":"Ken","originatorConversationID":"C2f6123","statusCode":"0","statusMessage":"Notification received successfully"},"responsePayload":{"transactionInfo":{"transactionId":"TXN081"}}}

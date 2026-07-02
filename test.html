@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>KCB IPN - Test Form</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: inline-block; width: 150px; font-weight: bold; }
+        input, select { padding: 8px; border: 1px solid #ddd; border-radius: 4px; width: 300px; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .response { margin-top: 20px; padding: 15px; background: #f4f4f4; border-radius: 4px; white-space: pre-wrap; }
+        .success { color: green; }
+        .error { color: red; }
+        .tabs { margin-bottom: 20px; }
+        .tab { padding: 10px 20px; background: #f0f0f0; cursor: pointer; border: 1px solid #ddd; }
+        .tab.active { background: #007bff; color: white; }
+    </style>
+</head>
+<body>
+    <h1>🧪 KCB IPN Test Form</h1>
+    <p>Endpoint: <code>http://localhost/kcb-ipn/kcb-ipn.php</code></p>
+    
+    <div class="tabs">
+        <button class="tab active" onclick="showTab('till')">Till Notification</button>
+        <button class="tab" onclick="showTab('account')">Account Notification</button>
+    </div>
+
+    <div id="till">
+        <h2>📱 Till Notification Test</h2>
+        <form onsubmit="sendIPN('till'); return false;">
+            <div class="form-group">
+                <label>Phone Number:</label>
+                <input type="text" id="till_phone" value="254711000000">
+            </div>
+            <div class="form-group">
+                <label>Amount:</label>
+                <input type="text" id="till_amount" value="1000">
+            </div>
+            <div class="form-group">
+                <label>Narration:</label>
+                <input type="text" id="till_narration" value="School Fees">
+            </div>
+            <div class="form-group">
+                <label>Customer Name:</label>
+                <input type="text" id="till_name" value="John Doe">
+            </div>
+            <div class="form-group">
+                <label>Channel Code:</label>
+                <input type="text" id="till_channel" value="522533">
+            </div>
+            <button type="submit">Send Till Notification</button>
+        </form>
+    </div>
+
+    <div id="account" style="display:none;">
+        <h2>🏦 Account Notification Test</h2>
+        <form onsubmit="sendIPN('account'); return false;">
+            <div class="form-group">
+                <label>Transaction Reference:</label>
+                <input type="text" id="acc_ref" value="FT000262556">
+            </div>
+            <div class="form-group">
+                <label>Amount:</label>
+                <input type="text" id="acc_amount" value="1000">
+            </div>
+            <div class="form-group">
+                <label>Customer Name:</label>
+                <input type="text" id="acc_name" value="John Doe">
+            </div>
+            <div class="form-group">
+                <label>Phone:</label>
+                <input type="text" id="acc_phone" value="254711000000">
+            </div>
+            <div class="form-group">
+                <label>Account Number:</label>
+                <input type="text" id="acc_account" value="1234567890">
+            </div>
+            <button type="submit">Send Account Notification</button>
+        </form>
+    </div>
+
+    <div id="response" class="response">Waiting for response...</div>
+
+    <script>
+        function showTab(tab) {
+            document.getElementById('till').style.display = tab === 'till' ? 'block' : 'none';
+            document.getElementById('account').style.display = tab === 'account' ? 'block' : 'none';
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        async function sendIPN(type) {
+            const responseDiv = document.getElementById('response');
+            responseDiv.textContent = 'Sending...';
+            responseDiv.className = 'response';
+
+            let data;
+            if (type === 'till') {
+                data = {
+                    "header": {
+                        "messageID": "TEST" + Date.now(),
+                        "originatorConversationID": "TESTCONV" + Date.now(),
+                        "channelCode": document.getElementById('till_channel').value,
+                        "timeStamp": new Date().toISOString().replace(/[-:T.]/g, '').slice(0, 14)
+                    },
+                    "requestPayload": {
+                        "primaryData": {
+                            "businessKey": "1234567",
+                            "businessKeyType": "notifyBiller"
+                        },
+                        "additionalData": {
+                            "notificationData": {
+                                "businessKey": "1234567",
+                                "businessKeyType": "BillReferenceNumber",
+                                "debitMSISDN": document.getElementById('till_phone').value,
+                                "transactionAmt": document.getElementById('till_amount').value,
+                                "transactionDate": new Date().toString(),
+                                "transactionID": "FT" + Date.now(),
+                                "firstName": document.getElementById('till_name').value,
+                                "currency": "KES",
+                                "narration": document.getElementById('till_narration').value,
+                                "transactionType": "MPESA",
+                                "balance": "0"
+                            }
+                        }
+                    }
+                };
+            } else {
+                data = {
+                    "transactionReference": document.getElementById('acc_ref').value,
+                    "requestId": "REQ" + Date.now(),
+                    "channelCode": "202",
+                    "timestamp": new Date().toISOString().replace(/[-:T.]/g, '').slice(0, 14),
+                    "transactionAmount": document.getElementById('acc_amount').value,
+                    "currency": "KES",
+                    "customerName": document.getElementById('acc_name').value,
+                    "customerMobileNumber": document.getElementById('acc_phone').value,
+                    "balance": "0",
+                    "narration": "Account Transfer",
+                    "creditAccountIdentifier": document.getElementById('acc_account').value,
+                    "organizationShortCode": "202",
+                    "tillNumber": "202"
+                };
+            }
+
+            try {
+                const response = await fetch('http://localhost/kcb-ipn/kcb-ipn.php', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                const text = await response.text();
+                responseDiv.textContent = text;
+                try {
+                    const json = JSON.parse(text);
+                    responseDiv.className = 'response ' + (json.header?.statusCode === '0' ? 'success' : 'error');
+                } catch {
+                    responseDiv.className = 'response';
+                }
+            } catch (error) {
+                responseDiv.textContent = 'Error: ' + error.message;
+                responseDiv.className = 'response error';
+            }
+        }
+    </script>
+</body>
+</html>
